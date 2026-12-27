@@ -1,0 +1,47 @@
+1283|兰甘亨碑文所述的治国之道|Rule described in the Ramkhamhaeng Inscription|0|sukhothai|碑文称贸易不抽税、遗产归子女、百姓可鸣钟申诉。|The stone speaks of untaxed trade, inheritance by children and a bell for petitions.
+1292|孟莱法典|The Mangraisat code|3|lanna|兰纳的习惯法汇编，规定赔偿与刑罚；现存抄本为后世整理。|Lanna customary law on fines and penalties; surviving copies were compiled later.
+1361|阿瑜陀耶早期刑事与土地法|Early Ayutthaya laws|3|uthong|开国时期颁布的诉讼、拐带、盗窃和土地法令。|Founding-era laws on lawsuits, abduction, theft and land.
+1454|萨迪纳授田等级法|Sakdina ranking law|1|suphan|以“授田数”标示每个人的身份与权责。|Each person's rank and duty was measured in notional units of land.
+1455|戴莱洛迦纳官制改革|Trailok's administrative reform|1|suphan|分文武两大系统与四部，影响暹罗行政四百年。|Civil and military arms with four ministries shaped government for four centuries.
+1458|王室法（宫廷法）|The Palace Law|0|suphan|规定王室等级、礼仪与继承秩序。|Set royal ranks, ceremony and order of succession.
+1688|对欧洲人的限制措施|Limits on Europeans|6|banphlu|政变后逐出法军，收紧与欧洲的往来。|After the coup French troops left and dealings with Europe were tightened.
+1805|《三印法典》|The Three Seals Law|3|earlybkk|整理古法而成，使用到20世纪初。|A collation of old laws used into the early 20th century.
+1826|《伯尼条约》|Burney Treaty|6|earlybkk|与英国约定通商条件和边界事宜。|Terms of trade and border matters with Britain.
+1833|与美国友好通商条约|Treaty with the United States|6|earlybkk|美国在亚洲最早的条约之一。|One of the earliest US treaties in Asia.
+1855|《鲍林条约》|Bowring Treaty|6|reform|进口税定为3%，给予英国领事裁判权。|A 3% import duty and consular jurisdiction for Britain.
+1874|废奴与解放劳役法令|Abolition of slavery and corvée|5|reform|分阶段实施，1905年《废奴法》最终完成。|Phased in and completed by the Act of 1905.
+1897|秘密会社法|Secret Societies Act|1|reform|要求社团登记，管理大量华人移民社团。|Required societies to register, aimed at Chinese migrant associations.
+1892|中央各部改制|Ministerial reform|1|reform|建立按职能分工的现代内阁部门。|Modern ministries organised by function.
+1897|地方行政法|Local Administration Act|1|reform|确立村、区、县、府的层级。|Set the village, subdistrict, district and province levels.
+1902|僧团管理法|Sangha Act|2|reform|首次以法律统一全国僧团组织。|First national law organising the monkhood.
+1905|征兵法|Military Conscription Act|1|reform|以征兵取代劳役。|Conscription replaced corvée.
+1908|现代刑法典|Penal Code of 1908|3|reform|参照欧洲法律，为收回司法权铺路。|Modelled on European law, a step to regaining legal sovereignty.
+1913|姓氏法|Surname Act|5|lateabs|要求每个家庭登记固定姓氏。|Every family had to register a surname.
+1921|初等教育法|Primary Education Act|5|lateabs|实行义务初等教育。|Compulsory primary schooling.
+1924|王位继承法|Palace Law of Succession|0|lateabs|拉玛六世制定，至今仍是继承的基本依据。|Issued by Rama VI and still the basis of succession.
+1932|暹罗王国临时宪法|Provisional constitution of 1932|0|lateabs|6月27日颁布，宣告主权属于人民。|Promulgated on 27 June, declaring that sovereignty belongs to the people.
+1932|首部永久宪法|Constitution of December 1932|0|ppl|确立君主立宪与议会。|Established constitutional monarchy and a parliament.
+1935|一夫一妻制|Monogamy under the civil code|5|ppl|民商法典亲属编实施，婚姻以登记的一夫一妻为准。|The family section of the Civil Code recognised registered monogamous marriage only.
+1939|国名与“国民信条”通告|Name change and the cultural mandates|5|ppl|改国名为泰国，规定衣着、语言和爱国礼仪。|Renamed the country and set rules on dress, language and patriotic conduct.
+1946|1946年宪法|1946 Constitution|0|ppl|两院制，扩大民选。|Two chambers and wider elections.
+1949|1949年宪法|1949 Constitution|0|ppl|国名确定为泰国。|Fixed the name Thailand.
+1954|土地法典|Land Code|4|ppl|确立土地所有权登记制度。|Set up land title registration.
+1956|劳工法|Labour Act|4|ppl|首部较完整的劳动立法，次年政变后废止。|The first broad labour law, repealed after the coup.
+1959|沙立临时宪法|Interim charter of 1959|0|sarit|第17条赋予总理极大权力。|Article 17 gave the premier sweeping powers.
+1960|投资促进法|Investment Promotion Act|4|sarit|以税收优惠吸引外资。|Tax breaks to attract foreign capital.
+1962|僧团法（修订）|Sangha Act of 1962|2|sarit|以大长老会议管理僧团。|The Supreme Sangha Council governs the monkhood.
+1974|1974年宪法|1974 Constitution|0|swing|被认为是较民主的一部。|Seen as one of the more democratic charters.
+1975|农地改革法|Agricultural Land Reform Act|4|swing|回应农民运动，分配农地。|Answered farmers' movements by allocating land.
+1978|1978年宪法|1978 Constitution|0|swing|“半民主”体制的基础。|The frame of the semi-democratic years.
+1990|社会保障法|Social Security Act|5|swing|为受雇者建立医疗、伤残和养老保险。|Health, disability and pension cover for employees.
+1991|1991年宪法|1991 Constitution|0|swing|1992年事件后修订，要求总理由民选议员出任。|Amended after 1992 so that the premier must be an elected MP.
+1997|“人民宪法”|The 1997 People's Constitution|0|reform97|广泛征求意见，设宪法法院、反腐委员会和选举委员会。|Drafted with wide consultation; created the Constitutional Court and watchdog bodies.
+1999|国家教育法|National Education Act|5|reform97|确立12年免费教育等改革方向。|Set directions including twelve years of free schooling.
+2002|全民健康保障法|National Health Security Act|5|reform97|使30铢医疗计划有了法律基础。|Gave the 30-baht scheme a legal base.
+2007|2007年宪法|2007 Constitution|0|color|政变后起草，经公投通过。|Drafted after the coup and passed by referendum.
+2014|临时宪法|Interim charter of 2014|0|ncpo|第44条赋予军政府首脑广泛权力。|Section 44 gave the junta leader broad powers.
+2017|现行宪法|2017 Constitution|0|ncpo|经公投通过；首届参议院由任命产生。|Passed by referendum; the first Senate was appointed.
+2019|个人资料保护法|Personal Data Protection Act|5|ncpo|2022年全面实施。|Fully in force from 2022.
+2022|大麻从毒品清单移除|Cannabis delisted|4|ncpo|之后政府多次收紧管理。|Rules were tightened again afterwards.
+2024|婚姻平权法|Marriage Equality Act|5|now|2025年1月生效。|In force from January 2025.
+2026|修宪公投|Referendum on a new constitution|0|now|2月8日过半赞成启动起草程序，仍需后续步骤。|A majority on 8 February backed starting the drafting process; more steps remain.

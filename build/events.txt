@@ -1,0 +1,157 @@
+-35000||forager|3|Mae Hong Son|邦马帕岩厦的早期居民|Early people at Tham Lod|夜丰颂的岩厦里保存着三万多年前人类活动的遗迹。|Rockshelters in Mae Hong Son keep traces of people from more than thirty thousand years ago.
+-9000||forager|5|Mae Hong Son|仙人洞的植物遗存|Plant remains at Spirit Cave|考古学家在仙人洞发现多种植物遗存，曾引发东南亚早期种植的讨论。|Many plant remains found at Spirit Cave started a debate on early cultivation in Southeast Asia.
+-2000||banchiang|5||稻作农耕村落扩展|Rice farming villages spread|种稻、养猪养鸡的村落在高原和河谷出现。|Villages growing rice and keeping pigs and chickens spread across plateau and valleys.
+-1500||banchiang|4|Ban Chiang|青铜技术出现|Bronze working appears|班清等地开始铸造青铜器，年代上下限学界仍有争论。|Bronze was cast at Ban Chiang and elsewhere; scholars still debate the exact dates.
+-400||banchiang|4|Ban Chiang|铁器普及与环壕聚落|Iron and moated villages|铁器用于农具和武器，呵叻高原出现许多环壕村落。|Iron tools and weapons spread and moated villages appeared on the Khorat Plateau.
+250||funan|6|U Thong|与扶南、印度的海上往来|Trade with Funan and India|暹罗湾沿岸港口进入扶南主导的贸易网络。|Ports on the Gulf of Siam joined the trade network led by Funan.
+300||funan|2|U Thong|佛教与婆罗门教传入|Buddhism and Brahmanism arrive|印度商人和僧侣带来宗教、文字和王权观念。|Indian merchants and monks brought religion, writing and ideas of kingship.
+638||dvaravati|6|Nakhon Pathom|玄奘记下“堕罗钵底”|Xuanzang records Dvaravati|玄奘虽未亲至，记下了东方有堕罗钵底国。唐朝时该国曾遣使入唐。|Xuanzang, who did not visit, noted a kingdom of Dvaravati to the east; it also sent envoys to Tang China.
+670||dvaravati|2|Nakhon Pathom|佛统一带兴建大佛塔|Great stupas at Nakhon Pathom|今佛统大金塔的前身据信可追溯到这一时期或更早。|The predecessor of today's Phra Pathom Chedi is thought to date from this age or earlier.
+700||dvaravati|3|U Thong|法轮石雕与孟文碑铭|Dharma wheels and Mon inscriptions|堕罗钵底工匠制作大型石法轮，并用孟文刻写碑铭。|Craftsmen carved large stone Dharma wheels and wrote inscriptions in Mon.
+750||hariphun|0|Lamphun|哈利蓬猜建国（传说年代）|Haripunjaya founded (traditional date)|传说占末底维女王自罗斛北上建国。|Legend says Queen Camadevi came north from Lavo and founded the state.
+775||srivijaya|2|Chaiya|猜也的室利佛逝碑铭|The Srivijaya inscription of 775|一方775年的碑铭记载室利佛逝王建佛寺，常与猜也或洛坤联系。|A stone of 775 records a Srivijaya king building Buddhist shrines; it is linked with Chaiya or Nakhon Si Thammarat.
+1010||khmer|0|Lopburi|华富里纳入吴哥势力范围|Lopburi under Angkor|吴哥王苏利耶跋摩一世时期，高棉影响深入湄南河流域。|Under Suryavarman I, Khmer influence reached deep into the Chao Phraya basin.
+1108||khmer|3|Phimai|披迈石宫扩建|The temple of Phimai|披迈石宫建于11至12世纪，连接吴哥的道路通到这里。|Built in the 11th–12th centuries at the end of a royal road from Angkor.
+1150||khmer|2|Phanom Rung|帕农龙山神庙建成|The Phanom Rung sanctuary|建在死火山上的湿婆神庙，是高棉建筑的杰作。|A Shiva temple on an extinct volcano, a masterpiece of Khmer architecture.
+1238||sukhothai|0|Sukhothai|素可泰立国|Sukhothai founded|泰人首领击退高棉守将，拥立膺沙罗铁为王。|Tai chiefs drove out the Khmer governor and made Si Inthrathit king.
+1247||srivijaya|1|Nakhon Si Thammarat|单马令王出兵斯里兰卡|Tambralinga attacks Sri Lanka|旃陀罗婆奴远征锡兰，反映半岛港市的实力。|Chandrabhanu's expedition to Lanka showed the strength of a peninsular port state.
+1262||lanna|0|Chiang Rai|孟莱王建清莱|Mangrai builds Chiang Rai|孟莱以清莱为基地向南扩张。|Mangrai made Chiang Rai his base for pushing south.
+1281||sukhothai|6|Sukhothai|暹国与元朝往来|Envoys between Xian and Yuan China|1282年起元朝遣使招谕，13世纪末“暹国”多次向元朝进贡。|From 1282 the Yuan sent missions, and the state of Xian sent tribute several times in the late 13th century.
+1283||sukhothai|3|Sukhothai|泰文创制（传说）|The Thai script|碑铭称兰甘亨创制泰文。碑文真伪在学界曾有争论。|An inscription says Ramkhamhaeng devised the Thai script; scholars have debated the stone.
+1287||lanna|0|Chiang Mai|三王结盟|The pact of three kings|孟莱、兰甘亨与帕尧王昂孟结盟。|Mangrai, Ramkhamhaeng and Ngam Mueang of Phayao made an alliance.
+1292||lanna|1|Lamphun|孟莱攻取哈利蓬猜|Mangrai takes Haripunjaya|南奔的孟族王国并入兰纳，具体年份有1281与1292两说。|The Mon kingdom of Lamphun joined Lanna; dates of 1281 and 1292 are both given.
+1296||lanna|0|Chiang Mai|清迈建城|Chiang Mai founded|孟莱营建“新城”清迈，至今仍是北部中心。|Mangrai built the “new city”, still the centre of the north.
+1351||uthong|0|Ayutthaya|阿瑜陀耶建都|Ayutthaya founded|乌通王在三河环抱的岛上建都，即拉玛铁菩提一世。|U Thong, as Ramathibodi I, built his capital on an island ringed by three rivers.
+1360||uthong|0|Ayutthaya|早期法典颁行|Early law codes|开国君主颁布一批刑事、婚姻、土地法令。|The founding king issued laws on crime, marriage and land.
+1371||uthong|6|Ayutthaya|向明朝朝贡|Tribute to the Ming|暹罗使节频繁赴明，带去苏木、胡椒、象牙。|Siamese missions went often to Ming China with sappanwood, pepper and ivory.
+1377||uthong|6|Ayutthaya|明太祖赐“暹罗国王之印”|The Ming seal for “Xianluo”|从此中文以“暹罗”称呼这个王国。|From then China called the kingdom Xianluo (Siam).
+1408||uthong|6|Ayutthaya|郑和船队到访前后|Zheng He's fleets call|郑和下西洋时船队曾访暹罗，马欢《瀛涯胜览》有记载。|Ships of Zheng He's voyages called at Siam; Ma Huan described it.
+1409||suphan|0|Ayutthaya|因陀罗阇夺位|Intharacha takes the throne|素攀家族重掌王位。|The Suphan house regained the throne.
+1431||suphan|1|Angkor|攻陷吴哥|The fall of Angkor|阿瑜陀耶军攻破吴哥，高棉政治中心随后南移。|Ayutthaya's army took Angkor and the Khmer centre later moved south.
+1438||suphan|0|Phitsanulok|素可泰并入阿瑜陀耶|Sukhothai absorbed|王子出镇彭世洛，素可泰王系结束。|A prince was sent to govern Phitsanulok and the Sukhothai line ended.
+1455||suphan|0|Ayutthaya|官制改革与萨迪纳制|Trailok's reforms|分设文、武两大系统和城务、宫务、财务、田务四部，按“授田数”定身份。|Civil and military arms and four ministries were set up, and rank was measured in sakdina.
+1477||lanna|2|Chiang Mai|清迈第八次佛教结集（传统计数）|Buddhist council at Chiang Mai|提洛卡拉王在大菩提寺主持三藏结集。|Tilokarat held a council at Wat Jet Yot to revise the scriptures.
+1511||suphan|6|Ayutthaya|葡萄牙使节来访|The first Portuguese envoy|葡萄牙占领马六甲前后遣使暹罗，是最早到来的欧洲国家。|Around the capture of Malacca, Portugal sent an envoy, the first European state to do so.
+1548||suphan|1|Ayutthaya|缅甸首次大举进攻与苏里育泰王后|First great Burmese attack; Queen Suriyothai|传说王后苏里育泰骑象救夫阵亡。|By tradition Queen Suriyothai died on her elephant saving the king.
+1558||burmalanna|1|Chiang Mai|缅甸征服清迈|Burma takes Chiang Mai|东吁王莽应龙攻下清迈，兰纳沦为属国。|Bayinnaung took Chiang Mai and Lanna became a vassal.
+1564||suphan|1|Ayutthaya|白象之争|War of the white elephants|缅甸索要白象不成兴兵，暹罗被迫臣服。|Burma's demand for white elephants led to war and Siam's submission.
+1569||suphan|1|Ayutthaya|阿瑜陀耶第一次陷落|The first fall of Ayutthaya|缅甸攻破都城，扶立摩诃探马罗阇。|Burma took the city and installed Maha Thammaracha.
+1584||sukhodynasty|0|Phitsanulok|纳黎萱宣布独立|Naresuan declares independence|王子在景栋战事期间宣告脱离缅甸。|The prince renounced Burmese overlordship.
+1584||pattani|0|Pattani|拉贾·希贾乌即位|The Green Queen of Patani|北大年进入女王时代。|Patani's age of queens began.
+1593||sukhodynasty|1|Nong Sarai|象战|The elephant duel|纳黎萱与缅甸王储骑象决战并获胜；战场位置与细节各家说法不同。|Naresuan beat the Burmese crown prince in an elephant duel; accounts differ on the site and details.
+1598||sukhodynasty|6|Ayutthaya|与西班牙订约|Treaty with Spain|暹罗与马尼拉的西班牙当局签订通商条约。|A trade treaty was made with the Spanish at Manila.
+1604||sukhodynasty|6|Pattani|荷兰与英国商馆|Dutch and English traders|荷兰人进入阿瑜陀耶，英国人1612年到来。|The Dutch reached Ayutthaya, and the English arrived in 1612.
+1608||sukhodynasty|6|Ayutthaya|暹罗使节抵达荷兰|Envoys to the Netherlands|最早抵达欧洲的暹罗使团之一。|One of the first Siamese missions to reach Europe.
+1621||sukhodynasty|6|Ayutthaya|山田长政与日本町|Yamada Nagamasa and the Japanese quarter|日本人组成卫队和商团，一度影响宫廷。|Japanese formed guards and trading groups and for a time swayed the court.
+1623||sukhodynasty|2|Phra Phutthabat|发现佛足迹|The Buddha's footprint|颂昙王时代在北标发现“佛足”，建寺朝拜，成为王室朝圣地。|In King Songtham's reign a “footprint” was found and a shrine built, a royal pilgrimage site.
+1629||prasat|0|Ayutthaya|巴萨通篡位|Prasat Thong's usurpation|大臣废幼主自立。|The minister removed the child king and took the throne.
+1662||prasat|1|Chiang Mai|纳莱北征|Narai's northern campaign|一度攻占清迈，但未能长期控制。|Narai briefly took Chiang Mai but could not hold it.
+1664||prasat|5|Ayutthaya|荷兰人逼签专营条约|The Dutch treaty of 1664|荷兰封锁后取得皮革专营等权利。|After a blockade the Dutch won a monopoly in hides and other rights.
+1680||prasat|3|Lopburi|华富里作为第二都城|Lopburi as second capital|纳莱常驻华富里，建宫殿和天文台。|Narai lived much at Lopburi, with a palace and an observatory.
+1686||prasat|6|Ayutthaya|暹罗使团觐见路易十四|Siamese envoys at Versailles|戈沙班率领的使团在凡尔赛受到隆重接待。|Kosa Pan's embassy was received in splendour at Versailles.
+1688||banphlu|0|Lopburi|1688年政变|The revolution of 1688|帕碧罗阇掌权，华尔康被处死，法军撤离。|Phetracha took power, Phaulkon was executed and French troops left.
+1724||banphlu|5|Ayutthaya|大米出口增长|Rice exports to China|清朝鼓励进口暹罗大米，对华帆船贸易兴旺。|Qing China encouraged Siamese rice and the junk trade boomed.
+1753||banphlu|2|Ayutthaya|暹罗僧团赴斯里兰卡|Siamese monks to Sri Lanka|帮助锡兰重建比丘传承，当地称“暹罗派”。|They restored monastic ordination there, known as the Siam Nikaya.
+1760||banphlu|1|Ayutthaya|缅甸贡榜王朝进攻|Konbaung attack|缅王雍籍牙围城，负伤退兵。|King Alaungpaya besieged the city and withdrew wounded.
+1765||banphlu|1|Bang Rachan|邦拉占村民抵抗|Resistance at Bang Rachan|村民多次击退缅军，成为后世的爱国传说。|Villagers beat off Burmese attacks several times, a story later told as patriotic legend.
+1767||banphlu|1|Ayutthaya|阿瑜陀耶陷落|The fall of Ayutthaya|缅军破城焚毁，王国灭亡。|A Burmese army stormed and burned the city and the kingdom ended.
+1767||thonburi|0|Chanthaburi|郑信起兵复国|Taksin raises an army|郑信以尖竹汶为基地，当年收复都城一带，定都吞武里。|From Chanthaburi Taksin retook the capital area the same year and settled at Thonburi.
+1770||thonburi|1|Chiang Mai|重新统一各地|Reunification|陆续平定彭世洛、呵叻、洛坤等割据势力。|Rival regimes at Phitsanulok, Khorat and Nakhon were overcome.
+1774||thonburi|1|Chiang Mai|收复清迈|Chiang Mai retaken|暹罗与甲威拉等北部首领联手赶走缅军。|Siam and northern leaders including Kawila drove the Burmese out.
+1778||thonburi|1|Bangkok|玉佛从万象迎回|The Emerald Buddha|暹罗军进入万象，带回玉佛。|Siamese troops took Vientiane and brought back the Emerald Buddha.
+1782||earlybkk|0|Bangkok|却克里王朝建立、定都曼谷|Bangkok and the Chakri dynasty|拉玛一世即位，在河东岸建新都和大王宫。|Rama I took the throne and built a new capital and Grand Palace on the east bank.
+1785||earlybkk|1|Phuket|九军之战与普吉守城|The Nine Armies war|缅甸分九路来攻被击退；普吉两姐妹率众守城。|Burma attacked in nine armies and was repelled; two sisters led Phuket's defence.
+1805||earlybkk|0|Bangkok|《三印法典》|The Three Seals Law|整理修订古法，加盖三枚官印。|Old laws were collated, revised and stamped with three seals.
+1809||earlybkk|3|Bangkok|宫廷文学黄金时代|A golden age of poetry|拉玛二世与诗人顺通蒲时代，《拉玛坚》剧本等流行。|The age of Rama II and the poet Sunthorn Phu.
+1826||earlybkk|6|Bangkok|与英国订《伯尼条约》|The Burney Treaty|暹罗与英国订约，1833年又与美国订约。|A treaty with Britain, followed in 1833 by one with the United States.
+1826||earlybkk|1|Nakhon Ratchasima|昭阿努起兵与呵叻之战|Anouvong's war|万象王昭阿努南下，呵叻一位官员之妻莫夫人相传率众抵抗；次年万象被毁。|King Anouvong of Vientiane marched south; Lady Mo is said to have led resistance at Khorat. Vientiane was destroyed.
+1835||earlybkk|4|Bangkok|传教士引入西医与印刷|Western medicine and printing|美国传教士丹·布拉德利抵暹罗，引入种痘和印刷。|The American missionary Dan Bradley brought vaccination and printing.
+1855||reform|6|Bangkok|《鲍林条约》|The Bowring Treaty|开放自由贸易、低关税与领事裁判权，大米出口激增。|It opened free trade with low tariffs and consular jurisdiction; rice exports soared.
+1861||reform|4|Bangkok|修建石龙军路|Charoen Krung Road|曼谷最早的现代马路之一。|One of Bangkok's first modern roads.
+1868||reform|4|Bangkok|蒙固王观日食|The eclipse of 1868|国王推算日食地点并邀外宾观测，返回后患疟疾去世。|The king calculated an eclipse, invited foreign guests to watch and died of malaria afterwards.
+1873||reform|0|Bangkok|废除匍匐礼|Prostration abolished|朱拉隆功亲政后下令废除跪伏礼仪。|Chulalongkorn ended prostration at court.
+1874||reform|0|Bangkok|开始废奴|Ending slavery begins|分阶段废除奴隶与劳役制度，1905年最终完成。|Slavery and corvée were ended in stages, completed in 1905.
+1888||reform|4|Bangkok|诗里拉医院开办|Siriraj Hospital|第一家现代公立医院。|The first modern public hospital.
+1892||reform|0|Bangkok|内阁各部成立|Modern ministries|按职能设12个部，取代旧制。|Twelve functional ministries replaced the old system.
+1893||reform|1|Paknam|北榄事件|The Paknam incident|法国炮舰闯入湄南河，暹罗被迫放弃湄公河左岸。|French gunboats forced the river and Siam gave up the left bank of the Mekong.
+1897||reform|4|Ayutthaya|首条铁路通车|The first state railway|曼谷至阿瑜陀耶段通车。|The line from Bangkok to Ayutthaya opened.
+1897||reform|6|Bangkok|朱拉隆功首次访欧|First royal tour of Europe|访问多国元首，宣示暹罗是文明国家。|The king met European heads of state to show Siam as a modern nation.
+1902||reform|0|Pattani|北大年并入|Patani annexed|废除马来各邦王权，推行州府制。|Malay rulers lost their power under the provincial system.
+1904||reform|6|Bangkok|对法割让|Cessions to France|让出湄公河右岸部分地区，1907年又让出马德望、暹粒。|Land west of the Mekong was ceded, and Battambang and Siem Reap followed in 1907.
+1909||reform|6|Bangkok|英暹条约|The Anglo-Siamese Treaty|吉打、吉兰丹、丁加奴、玻璃市转给英国。|Kedah, Kelantan, Terengganu and Perlis passed to Britain.
+1913||lateabs|0|Bangkok|实行姓氏制|Surnames introduced|1913年颁布姓氏法，国王亲自为许多家族赐姓。|A surname law of 1913; the king gave many families names.
+1917||lateabs|1|Bangkok|参加第一次世界大战|Joining the First World War|对德奥宣战并派兵赴欧，战后借此修订不平等条约。|Siam declared war, sent troops to Europe and later revised unequal treaties.
+1917||lateabs|4|Bangkok|朱拉隆功大学成立与新国旗|Chulalongkorn University and the tricolour|设立第一所大学，启用红白蓝三色旗。|The first university opened and the red-white-blue flag was adopted.
+1921||lateabs|0|Bangkok|初等义务教育法|Compulsory primary schooling|规定儿童必须入学。|Children were required to attend school.
+1932||lateabs|0|Bangkok|1932年革命|The 1932 revolution|人民党6月24日发动不流血政变，实行君主立宪。|On 24 June the People's Party seized power without bloodshed and brought in constitutional monarchy.
+1932||ppl|0|Bangkok|首部永久宪法|First permanent constitution|12月10日颁布，今为宪法纪念日。|Promulgated on 10 December, now Constitution Day.
+1933||ppl|1|Bangkok|保王派叛乱|The Boworadet rebellion|保王军队起事失败。|A royalist army rose and was defeated.
+1934||ppl|3|Bangkok|法政大学创立|Thammasat University|比里创办，面向大众培养法政人才。|Founded by Pridi to teach law and politics to ordinary people.
+1935||ppl|0|Bangkok|拉玛七世退位|Rama VII abdicates|在英国宣布退位，阿南塔·玛希敦继位。|He abdicated in England and Ananda Mahidol succeeded.
+1938||ppl|0|Bangkok|銮披汶出任总理|Phibun becomes premier|开启军人领导的国族建设。|The start of soldier-led nation building.
+1939||ppl|0|Bangkok|国名改为泰国|Siam becomes Thailand|1945年一度改回暹罗，1949年起定名泰国。|The name went back to Siam in 1945 and Thailand was fixed from 1949.
+1940||ppl|1|Ubon Ratchathani|泰法战争|The Franco-Thai war|向法属印度支那索回失地，1941年经日本调停取得部分领土，战后归还。|Thailand fought French Indochina for lost lands, gained some through Japanese mediation in 1941 and returned them after the war.
+1941||ppl|1|Bangkok|日军进入泰国|Japanese troops enter|12月8日日军登陆，泰国随后结盟并于1942年对英美宣战。|Japan landed on 8 December; Thailand allied with it and declared war on Britain and the US in 1942.
+1943||ppl|1|Kanchanaburi|泰缅“死亡铁路”|The Death Railway|盟军战俘和亚洲劳工大批死亡，亚洲劳工包括许多马来亚人。|Huge numbers of prisoners of war and Asian labourers died, many of them from Malaya.
+1945||ppl|6|Bangkok|自由泰与战后免责|Free Thai and peace|比里宣布宣战无效，泰国避免了战败国待遇。|Pridi declared the war declaration void and Thailand avoided being treated as a defeated enemy.
+1946||ppl|0|Bangkok|拉玛八世去世、拉玛九世即位|Rama VIII dies, Rama IX succeeds|6月9日年轻国王中枪身亡，其弟普密蓬继位。|The young king died of a gunshot on 9 June and his brother Bhumibol succeeded.
+1946||ppl|6|Bangkok|加入联合国|Joining the United Nations|12月成为联合国会员国。|Thailand became a UN member in December.
+1947||ppl|0|Bangkok|1947年政变|The 1947 coup|军方推翻政府，比里流亡。|The army overthrew the government and Pridi went into exile.
+1950||ppl|0|Bangkok|拉玛九世加冕|Coronation of Rama IX|5月5日加冕。|Crowned on 5 May.
+1950||ppl|1|Bangkok|派兵参加朝鲜战争|Troops to Korea|泰国加入联合国军。|Thailand joined the UN force.
+1954||ppl|6|Bangkok|东南亚条约组织总部设曼谷|SEATO at Bangkok|泰国成为美国冷战盟友。|Thailand became a Cold War ally of the United States.
+1957||ppl|0|Bangkok|沙立政变|Sarit's coup|銮披汶流亡日本。|Phibun fled to Japan.
+1961||sarit|5|Bangkok|第一个经济发展计划|The first development plan|由新成立的发展机构推动公路、水坝和工业。|Roads, dams and industry under a new planning board.
+1962||sarit|6|Preah Vihear|国际法院判柏威夏寺归柬|Preah Vihear ruling|国际法院裁定寺庙主权属于柬埔寨。|The International Court ruled the temple belongs to Cambodia.
+1964||sarit|4|Bangkok|普密蓬水库启用|Bhumibol Dam|大型水电和灌溉工程。|A great dam for power and irrigation.
+1967||sarit|6|Bangkok|东盟在曼谷成立|ASEAN born in Bangkok|泰、马、印尼、菲、新五国发表《曼谷宣言》。|Thailand, Malaysia, Indonesia, the Philippines and Singapore signed the Bangkok Declaration.
+1973||sarit|0|Bangkok|10·14事件|The 14 October uprising|数十万人上街要求宪法，流血冲突后他侬出走。|Hundreds of thousands demanded a constitution; after bloodshed Thanom left the country.
+1975||swing|6|Bangkok|与中华人民共和国建交|Relations with China|7月1日克立总理访华时建交。|Established on 1 July during Kukrit's visit.
+1976||swing|0|Bangkok|10·6事件|6 October 1976|法政大学遭攻击，多人死亡，军方当天政变。|Thammasat University was attacked with many deaths and the army took power that day.
+1980||swing|0|Bangkok|炳政府与招安政策|Prem and the amnesty policy|以政治手段招降共产党游击队，80年代初叛乱基本结束。|A political approach brought communist fighters in and the insurgency largely ended in the early 1980s.
+1982||swing|3|Bangkok|曼谷建都200周年|Bangkok's bicentennial|大王宫与玉佛寺修缮庆典。|Restorations and celebrations.
+1985||swing|5|Bangkok|东部沿海开发|The Eastern Seaboard|日资大量进入，工业化加速。|Japanese investment poured in and industry grew fast.
+1991||swing|0|Bangkok|军人政变|The 1991 coup|国家维持和平委员会推翻差猜政府。|The National Peace Keeping Council removed Chatichai.
+1992||swing|0|Bangkok|黑色五月|Black May|反对素金达任总理的示威遭开枪镇压；国王召见双方后局势平息。|Protests against Suchinda were fired on; the crisis ended after the king summoned both sides.
+1995||reform97|5|Bangkok|加入世界贸易组织|Joining the WTO|泰国成为创始成员。|Thailand was a founding member.
+1997||reform97|5|Bangkok|亚洲金融危机|The Asian financial crisis|7月2日泰铢放弃固定汇率暴跌，向国际货币基金组织求援。|On 2 July the baht was floated and crashed; Thailand turned to the IMF.
+1997||reform97|0|Bangkok|1997年“人民宪法”|The 1997 People's Constitution|引入独立监督机构和直选参议院。|It set up independent watchdogs and an elected Senate.
+1999||reform97|4|Bangkok|曼谷轻轨通车|The Skytrain opens|BTS缓解交通，改变城市面貌。|The BTS changed city travel.
+2001||reform97|0|Bangkok|他信上台|Thaksin takes office|泰爱泰党大胜。|Thai Rak Thai won by a wide margin.
+2002||reform97|5|Bangkok|30铢全民医疗|The 30-baht health scheme|大幅扩大医疗保障。|It greatly widened health coverage.
+2003||reform97|0|Bangkok|“扫毒战争”争议|The war on drugs|两千多人死亡，受到人权批评。|More than two thousand died, drawing human rights criticism.
+2004||reform97|1|Yala|泰南冲突升级|Violence in the deep south|北大年、也拉、陶公一带暴力持续多年。|Years of violence followed in Pattani, Yala and Narathiwat.
+2004||reform97|3|Khao Lak|印度洋海啸|The Indian Ocean tsunami|泰南海岸约5000多人遇难或失踪数千。|More than five thousand died on the Andaman coast, with thousands missing.
+2006||reform97|0|Bangkok|9月政变|The September 2006 coup|他信在纽约期间被推翻。|Thaksin was overthrown while in New York.
+2008||color|0|Bangkok|黄衫军占领机场|Airports occupied|素万那普机场关闭约一周，政党随后被法院解散。|Protesters shut the airports for about a week, then the courts dissolved the ruling party.
+2010||color|0|Bangkok|红衫军示威与清场|The 2010 crackdown|军队清场，前后约九十人死亡。|The army cleared the streets; about ninety people died.
+2011||color|3|Ayutthaya|2011年大水灾|The 2011 floods|大片地区和工业园被淹，数百人遇难，全球供应链受影响。|Vast areas and industrial estates flooded, hundreds died and world supply chains felt it.
+2014||color|0|Bangkok|5月政变|The May 2014 coup|陆军司令巴育接管政权。|Army chief Prayut took power.
+2015||ncpo|0|Bangkok|四面佛爆炸案|The Erawan shrine bombing|8月爆炸造成20人死亡。|A bomb in August killed 20 people.
+2015||ncpo|5|Bangkok|东盟经济共同体启动|ASEAN Economic Community|区域一体化推进。|Regional integration moved forward.
+2016||ncpo|0|Bangkok|拉玛九世去世|Death of Rama IX|10月13日驾崩，全国哀悼一年。|He died on 13 October and the nation mourned for a year.
+2016||ncpo|0|Bangkok|拉玛十世即位|Accession of Rama X|12月1日接受邀请即位。|He accepted the throne on 1 December.
+2017||ncpo|0|Bangkok|2017年宪法|The 2017 constitution|经2016年公投，4月颁布。|Approved by referendum in 2016 and promulgated in April.
+2018||ncpo|3|Mae Sai|睡美人洞救援|The Tham Luang cave rescue|少年足球队12人和教练被困18天后全部获救。|Twelve boys and their coach were all brought out after 18 days.
+2019||ncpo|0|Bangkok|拉玛十世加冕与大选|Coronation and election|3月大选，5月举行加冕典礼。|An election in March and the coronation in May.
+2020||ncpo|0|Bangkok|青年示威|The youth protests|要求新宪法、巴育下台，并提出王室改革诉求。|Protesters sought a new constitution, Prayut's resignation and reform of the monarchy.
+2020||ncpo|5|Bangkok|新冠疫情冲击旅游业|The pandemic hits tourism|边境关闭，经济大幅收缩。|Borders closed and the economy shrank sharply.
+2022||ncpo|3|Bangkok|大麻除罪与亚太经合峰会|Cannabis delisted; APEC summit|6月大麻从毒品名单移除；11月曼谷主办APEC。|Cannabis left the narcotics list in June and Bangkok hosted APEC in November.
+2023||ncpo|0|Bangkok|大选：前进党第一|Move Forward tops the election|得票和议席最多，但总理提名未过。|It won most seats but its candidate was not approved as premier.
+2023||now|0|Bangkok|赛塔任总理、他信回国|Srettha premier; Thaksin returns|8月同一天发生。|Both happened on the same day in August.
+2024||now|0|Bangkok|法院解散前进党、赛塔去职|Move Forward dissolved, Srettha removed|8月两项判决；前进党改组为人民党，佩通坦继任总理。|Two rulings in August; the party regrouped as the People's Party and Paetongtarn became premier.
+2025||now|3|Bangkok|同性婚姻合法化|Marriage equality|1月生效，东南亚首例。|In force from January, the first in Southeast Asia.
+2025||now|3|Bangkok|缅甸地震波及曼谷|The March earthquake|3月28日曼谷一座在建大楼倒塌，多人遇难。|On 28 March a building under construction in Bangkok collapsed with many deaths.
+2025||now|1|Preah Vihear|泰柬边境武装冲突|Fighting with Cambodia|7月和12月两轮交火，大量边民撤离，12月27日达成停火。|Fighting in July and December drove many from the border; a ceasefire was agreed on 27 December.
+2025||now|0|Bangkok|佩通坦去职、阿努廷上台|Paetongtarn removed, Anutin premier|8月29日宪法法院判决，9月阿努廷组阁。|The Constitutional Court ruled on 29 August and Anutin formed a government in September.
+2025||now|0|Bangkok|诗丽吉王太后逝世|Death of Queen Sirikit|10月24日去世，全国哀悼。|The Queen Mother died on 24 October and the nation mourned.
+2025||now|3|Hat Yai|合艾大水灾|The Hat Yai floods|11月南部特大洪水，死伤惨重。|Severe floods struck the south in November with heavy loss of life.
+2026||now|0|Bangkok|大选与修宪公投|Election and referendum|2月8日自豪泰党大胜，约六成选民赞成启动起草新宪法。|On 8 February Bhumjaithai won clearly and about 60% voted to start drafting a new constitution.
+2026||now|0|Bangkok|阿努廷连任总理|Anutin re-elected|3月19日众议院选举，组成联合政府。|The House chose him on 19 March to lead a coalition.
+2026||now|6|Bangkok|终止与柬埔寨的海域谅解备忘录|The maritime MOU ended|5月泰方终止2001年备忘录，柬方启动联合国海洋法公约下的强制调解。|In May Thailand ended the 2001 memorandum and Cambodia began compulsory conciliation under UNCLOS.
+2026||now|0|Bangkok|他信假释出狱|Thaksin paroled|5月11日服刑约8个月后假释。|He left prison on 11 May after about eight months.
+2026||now|0|Bangkok|巴差拉吉帝雅帕公主逝世|Death of Princess Bajrakitiyabha|6月11日去世，她自2022年底一直住院。|She died on 11 June, having been in hospital since late 2022.
+2026||now|3|Bangkok|曼谷水灾与全国洪灾|The 2026 floods|9月下旬曼谷两天降雨近300毫米，各地洪灾影响数百万人。|Almost 300 mm fell on Bangkok in two days in late September; floods elsewhere hit millions.
+2026||now|5|Bangkok|世界银行与货币基金组织年会|IMF–World Bank meetings|10月在曼谷举行，191个成员代表参加。|Held in Bangkok in October with delegates from 191 members.
+2026||now|0|Bangkok|国会不信任案未通过|No-confidence vote fails|12月11日阿努廷及阁员过关。|Anutin and his ministers survived on 11 December.
+2026||now|3|Bangkok|诗丽吉王太后王家火化典礼|Royal cremation of Queen Sirikit|12月16日在王家田广场举行。|Held at Sanam Luang on 16 December.
